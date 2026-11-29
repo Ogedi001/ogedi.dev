@@ -1,0 +1,46 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8aa1c0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#background)"/>
+  <text x="64" y="72" fill="#ffffff" font-size="42" font-family="Inter, Arial" font-weight="700">Selected dimensions do not imply every combination</text>
+  <text x="64" y="116" fill="#9fb0c8" font-size="24" font-family="Inter, Arial">A variant is one explicitly represented offer, not a generated Cartesian product.</text>
+
+  <rect x="64" y="176" width="430" height="430" rx="20" fill="#0f1a2b" stroke="#2f7cff" stroke-width="3"/>
+  <text x="104" y="232" fill="#77aaff" font-size="22" font-family="Inter, Arial" font-weight="700">SELECTED DIMENSIONS</text>
+  <text x="104" y="296" fill="#ffffff" font-size="24" font-family="ui-monospace, Consolas, monospace">fashion.colour</text>
+  <text x="104" y="344" fill="#9fb0c8" font-size="19" font-family="Inter, Arial">eligible choices: blue, black</text>
+  <line x1="104" y1="382" x2="454" y2="382" stroke="#31435d" stroke-width="2"/>
+  <text x="104" y="432" fill="#ffffff" font-size="24" font-family="ui-monospace, Consolas, monospace">fashion.apparel_size</text>
+  <text x="104" y="480" fill="#9fb0c8" font-size="19" font-family="Inter, Arial">interpreted with size-system context</text>
+  <text x="104" y="556" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">A version selects the axes it uses.</text>
+
+  <line x1="520" y1="388" x2="612" y2="388" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="642" y="176" width="894" height="430" rx="20" fill="#0f1a2b" stroke="#24c97a" stroke-width="3"/>
+  <text x="682" y="232" fill="#61d99d" font-size="22" font-family="Inter, Arial" font-weight="700">EXPLICITLY OFFERED COMBINATIONS · ILLUSTRATIVE</text>
+
+  <rect x="682" y="278" width="814" height="104" rx="14" fill="#16243a"/>
+  <circle cx="734" cy="330" r="20" fill="#3678e8"/>
+  <text x="778" y="324" fill="#ffffff" font-size="25" font-family="Inter, Arial" font-weight="700">Blue / Large</text>
+  <text x="778" y="356" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">one represented combination</text>
+  <rect x="1272" y="306" width="178" height="48" rx="24" fill="#17392f" stroke="#24c97a"/>
+  <text x="1310" y="337" fill="#83e9b0" font-size="18" font-family="Inter, Arial" font-weight="700">OFFERED</text>
+
+  <rect x="682" y="404" width="814" height="104" rx="14" fill="#111a2a" stroke="#35445a" stroke-dasharray="9 8"/>
+  <circle cx="734" cy="456" r="20" fill="none" stroke="#61728b" stroke-width="3"/>
+  <text x="778" y="450" fill="#c8d4e8" font-size="25" font-family="Inter, Arial">Blue / Small</text>
+  <text x="778" y="482" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">not represented; availability is not inferred</text>
+  <rect x="1272" y="432" width="178" height="48" rx="24" fill="#252c38" stroke="#52617a"/>
+  <text x="1306" y="463" fill="#b0bdcf" font-size="18" font-family="Inter, Arial" font-weight="700">NO RECORD</text>
+
+  <text x="682" y="556" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">A seller records only combinations that are actually offered.</text>
+  <text x="64" y="686" fill="#9fb0c8" font-size="20" font-family="Inter, Arial">The values above illustrate the model; they are not a claim about a specific product's inventory.</text>
+</svg>

@@ -15,7 +15,7 @@ tags:
 
 A catalog becomes difficult to model when the same browsing experience must describe products whose useful facts differ substantially. Apparel, furniture, and electronics do not share one natural set of fields. Yet shoppers still need consistent ways to understand, compare, and narrow what they see, while catalog managers need rules that make product data coherent.
 
-This design case study explores a general approach to that problem. The examples are illustrative, not claims about a deployed product or implementation.
+This case study explores a general approach to that problem. The category and lifecycle examples use concrete catalogue data; the variant combinations are explicitly illustrative and do not claim inventory for a particular product.
 
 ## The Problem
 
@@ -36,6 +36,8 @@ Represent categories as a hierarchy with stable identities and explicit parent-c
 Child categories can inherit applicable definitions and policies from their ancestors. For instance, an inherited attribute may apply to all electronics, while a laptop category adds a required screen size. Inheritance should be predictable: document whether a child can add rules, make an optional field required, or override an allowed value set. Avoid ambiguous precedence where several ancestors define competing rules.
 
 Keep stable category identifiers separate from names and paths shown to people. Names can change without changing identity. For exceptional restructures, a category may need an explicit replacement or redirect mapping rather than silently changing the meaning of its identifier.
+
+![Category hierarchy and apparel attribute policy](/catalog-category-policy.svg "A documented Electronics to Mobile phones relationship sits alongside an apparel policy: controlled colour and size-system context.")
 
 ### Governed attribute definitions
 
@@ -60,6 +62,8 @@ For example, material may describe an apparel item without changing which versio
 
 Store variants as explicit combinations that are actually offered. If a seller offers two colours across some sizes, represent those combinations directly. Do not generate a Cartesian product and imply that unoffered combinations exist. This also keeps descriptive product facts separate from variant-specific values.
 
+![Explicitly offered product variant combinations](/catalog-explicit-variants.svg "Illustrative combinations show that each offer is recorded explicitly; omitted combinations are not inferred.")
+
 ### Evolving definitions without rewriting meaning
 
 Categories, labels, validation rules, and vocabularies change. An edit that appears cosmetic can alter meaning: changing a unit, narrowing a range, or reusing an old choice code may reinterpret existing product data.
@@ -67,6 +71,8 @@ Categories, labels, validation rules, and vocabularies change. An edit that appe
 Treat governed definitions as versioned data. A product representation can record which definition revision was used to validate it, or preserve a resolved snapshot of the relevant definitions alongside its data. A new revision then governs new or explicitly updated records without silently changing old ones. Which information to snapshot depends on what must remain historically interpretable.
 
 When a definition changes, decide whether existing records remain valid under their original revision, need a reviewed migration, or should be flagged for correction. Keep that decision explicit and auditable. Never make a changed rule appear to have been true of old data unless that is an intentional, verified migration.
+
+![Product version publication and correction lifecycle](/catalog-version-lifecycle.svg "Publishing a correction advances the current representation while preserving the previous version as history.")
 
 ## Catalog Navigation
 
@@ -106,7 +112,7 @@ The preferred balance is neither a separate application for every category nor u
 
 ## Illustrative Examples
 
-These examples show how the model can be applied; they are illustrative and do not describe verified project features.
+The apparel and electronics scenarios below are illustrative and do not imply a deployed browse, inventory, or sales workflow. The category and lifecycle figures above use documented category keys, policy fields, and version transitions.
 
 - **Apparel:** A category can require a sizing system before accepting size values. Size and colour may be variant dimensions, while fabric composition remains descriptive. A seller can offer a specific set of size-colour combinations without implying that every combination is available.
 - **Electronics:** A laptop category can inherit general electronics attributes and define model-specific specifications such as processor family or display characteristics. A device's storage options may be explicit variants if users select among them; otherwise, storage can remain a descriptive specification. A definition revision can clarify a unit or vocabulary without silently reinterpreting earlier representations.

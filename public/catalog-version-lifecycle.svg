@@ -1,0 +1,54 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8aa1c0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#background)"/>
+  <text x="64" y="72" fill="#ffffff" font-size="42" font-family="Inter, Arial" font-weight="700">A correction creates history; it does not rewrite it</text>
+  <text x="64" y="116" fill="#9fb0c8" font-size="24" font-family="Inter, Arial">Example lifecycle: a seller publishes an item, corrects it, then publishes a new version.</text>
+
+  <rect x="64" y="190" width="330" height="220" rx="18" fill="#0f1a2b" stroke="#f5b53b" stroke-width="3"/>
+  <text x="96" y="238" fill="#f5c769" font-size="20" font-family="Inter, Arial" font-weight="700">VERSION 1</text>
+  <text x="96" y="284" fill="#ffffff" font-size="25" font-family="Inter, Arial" font-weight="700">Draft</text>
+  <text x="96" y="326" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">Apple iPhone 13 128 GB</text>
+  <text x="96" y="360" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">Condition: used</text>
+
+  <line x1="408" y1="300" x2="480" y2="300" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="411" y="270" fill="#9fb0c8" font-size="16" font-family="Inter, Arial">publish</text>
+
+  <rect x="500" y="190" width="330" height="220" rx="18" fill="#0f1a2b" stroke="#24c97a" stroke-width="3"/>
+  <text x="532" y="238" fill="#61d99d" font-size="20" font-family="Inter, Arial" font-weight="700">VERSION 1</text>
+  <text x="532" y="284" fill="#ffffff" font-size="25" font-family="Inter, Arial" font-weight="700">Published</text>
+  <text x="532" y="326" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">Current publication: v1</text>
+  <text x="532" y="360" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">Exact representation is stable</text>
+
+  <line x1="844" y1="300" x2="916" y2="300" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="845" y="270" fill="#9fb0c8" font-size="16" font-family="Inter, Arial">create correction</text>
+
+  <rect x="936" y="190" width="330" height="220" rx="18" fill="#0f1a2b" stroke="#f5b53b" stroke-width="3"/>
+  <text x="968" y="238" fill="#f5c769" font-size="20" font-family="Inter, Arial" font-weight="700">VERSION 2</text>
+  <text x="968" y="284" fill="#ffffff" font-size="25" font-family="Inter, Arial" font-weight="700">Draft</text>
+  <text x="968" y="326" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">v1 remains published</text>
+  <text x="968" y="360" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">while v2 is edited</text>
+
+  <line x1="1280" y1="300" x2="1352" y2="300" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1280" y="270" fill="#9fb0c8" font-size="16" font-family="Inter, Arial">publish v2</text>
+
+  <rect x="1372" y="190" width="164" height="220" rx="18" fill="#0f1a2b" stroke="#2f7cff" stroke-width="3"/>
+  <text x="1396" y="238" fill="#77aaff" font-size="18" font-family="Inter, Arial" font-weight="700">CURRENT</text>
+  <text x="1396" y="284" fill="#ffffff" font-size="24" font-family="Inter, Arial" font-weight="700">v2</text>
+  <text x="1396" y="326" fill="#c8d4e8" font-size="16" font-family="Inter, Arial">Published</text>
+  <text x="1396" y="366" fill="#9fb0c8" font-size="16" font-family="Inter, Arial">v1 becomes</text>
+  <text x="1396" y="390" fill="#9fb0c8" font-size="16" font-family="Inter, Arial">superseded</text>
+
+  <rect x="64" y="478" width="1472" height="154" rx="18" fill="#111a2a" stroke="#35445a" stroke-width="2"/>
+  <text x="100" y="528" fill="#ffffff" font-size="22" font-family="Inter, Arial" font-weight="700">Historical meaning stays explicit</text>
+  <text x="100" y="570" fill="#c8d4e8" font-size="19" font-family="Inter, Arial">A consumer that needs the old agreement must retain its exact version reference or its own snapshot.</text>
+  <text x="100" y="604" fill="#9fb0c8" font-size="18" font-family="Inter, Arial">The catalogue can resolve a version; it does not own another business process's historical record.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8aa1c0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <text x="64" y="72" fill="#ffffff" font-size="42" font-family="Inter, Arial" font-weight="700">Category structure gives product data its shape</text>
+  <text x="64" y="116" fill="#9fb0c8" font-size="24" font-family="Inter, Arial">Stable category identity on one side; effective, typed attributes on the other.</text>
+
+  <rect x="64" y="170" width="620" height="560" rx="20" fill="#0f1a2b" stroke="#2f7cff" stroke-width="3"/>
+  <text x="104" y="226" fill="#77aaff" font-size="23" font-family="Inter, Arial" font-weight="700">CATEGORY HIERARCHY</text>
+  <text x="104" y="270" fill="#ffffff" font-size="20" font-family="Inter, Arial">A parent gives context; a child narrows it.</text>
+
+  <rect x="116" y="330" width="500" height="116" rx="14" fill="#16243a" stroke="#45638b" stroke-width="2"/>
+  <text x="148" y="375" fill="#ffffff" font-size="29" font-family="Inter, Arial" font-weight="700">Electronics</text>
+  <text x="148" y="414" fill="#9fb0c8" font-size="21" font-family="ui-monospace, Consolas, monospace">electronics</text>
+
+  <line x1="366" y1="448" x2="366" y2="508" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="116" y="522" width="500" height="132" rx="14" fill="#16243a" stroke="#24c97a" stroke-width="2"/>
+  <text x="148" y="570" fill="#ffffff" font-size="29" font-family="Inter, Arial" font-weight="700">Mobile phones</text>
+  <text x="148" y="612" fill="#9fb0c8" font-size="20" font-family="ui-monospace, Consolas, monospace">electronics.mobile_phones</text>
+  <text x="104" y="694" fill="#c8d4e8" font-size="18" font-family="Inter, Arial">Example relationship from category reference data</text>
+
+  <line x1="710" y1="450" x2="790" y2="450" stroke="#8aa1c0" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="816" y="170" width="720" height="560" rx="20" fill="#0f1a2b" stroke="#24c97a" stroke-width="3"/>
+  <text x="856" y="226" fill="#61d99d" font-size="23" font-family="Inter, Arial" font-weight="700">APPAREL POLICY EXAMPLE</text>
+  <text x="856" y="270" fill="#ffffff" font-size="27" font-family="Inter, Arial" font-weight="700">Resolved definitions shape valid values</text>
+
+  <rect x="856" y="310" width="640" height="112" rx="12" fill="#16243a"/>
+  <text x="884" y="350" fill="#ffffff" font-size="21" font-family="ui-monospace, Consolas, monospace">fashion.colour</text>
+  <text x="884" y="387" fill="#c8d4e8" font-size="19" font-family="Inter, Arial">TEXT · controlled choices: blue, black</text>
+  <rect x="1300" y="332" width="164" height="42" rx="21" fill="#17392f" stroke="#24c97a"/>
+  <text x="1320" y="360" fill="#83e9b0" font-size="16" font-family="Inter, Arial" font-weight="700">VARIANT-ELIGIBLE</text>
+
+  <rect x="856" y="446" width="640" height="104" rx="12" fill="#16243a"/>
+  <text x="884" y="487" fill="#ffffff" font-size="21" font-family="ui-monospace, Consolas, monospace">fashion.size_system</text>
+  <text x="884" y="522" fill="#c8d4e8" font-size="19" font-family="Inter, Arial">Descriptive context for interpreting size</text>
+
+  <rect x="856" y="574" width="640" height="104" rx="12" fill="#16243a"/>
+  <text x="884" y="615" fill="#ffffff" font-size="21" font-family="ui-monospace, Consolas, monospace">fashion.apparel_size</text>
+  <text x="884" y="650" fill="#c8d4e8" font-size="19" font-family="Inter, Arial">Variant value checked against its size system</text>
+
+  <text x="64" y="804" fill="#9fb0c8" font-size="20" font-family="Inter, Arial">These are separate category examples, not a claim that every category shares the same attributes.</text>
+</svg>
